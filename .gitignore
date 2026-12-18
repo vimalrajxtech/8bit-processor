@@ -14,3 +14,4 @@ __pycache__/
 # Cocotb simulation build files
 sim_build/
 results.xml
+*.vscode

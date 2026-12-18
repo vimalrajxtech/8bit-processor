@@ -5,8 +5,8 @@ module cpu_controller(
 
     output reg [1:0] state,
 
-    output reg memory_read,
-    output reg alu_enable,
+    
+    
     output reg register_write,
     output reg pc_enable,
     output reg ir_load
@@ -35,15 +35,15 @@ end
 // Control signal generation
 always @(*) begin
 
-    memory_read = 0;
-    alu_enable = 0;
+    
+    
     register_write = 0;
     pc_enable = 0;
     ir_load = 0;
     case(state)
 
     FETCH: begin
-        memory_read = 1;
+        
         ir_load = 1;
     end
 
@@ -51,7 +51,7 @@ always @(*) begin
     end
 
     EXECUTE: begin
-        alu_enable = 1;
+        
     end
 
     WRITEBACK: begin

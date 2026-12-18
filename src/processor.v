@@ -1,7 +1,12 @@
 module processor(
     input clk,
-    input rst
+    input rst,
+
+    output [7:0] result_out,
+    output [7:0] pc_out,
+    output [1:0] state_out
 );
+
 wire [7:0] pc_value;
 wire [7:0] instruction;
 wire [1:0] opcode;
@@ -36,20 +41,19 @@ datapath dp (
     .opcode(opcode),
     .rd(rd),
     .write_enable(write_enable),
-    .result()
+    .result(result_out)
 );
 cpu_controller control (
     .clk(clk),
     
     .rst(rst),
-    .state(),
-    .memory_read(),
-    .alu_enable(),
+    .state(state_out),
+  
     .register_write(write_enable),
     .pc_enable(control_pc_enable),
     .ir_load(control_ir_load)
 );
 
 
-
+assign pc_out = pc_value;
 endmodule
