@@ -1,0 +1,891 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Clock                   Period          Waveform
+----------------------------------------------------
+core_clk                 10.00        0.00      5.00
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _301_ (recovery check against rising-edge clock core_clk)
+Path Group: **async_default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v rst (in)
+   0.08    1.08 ^ _156_/ZN (INV_X1)
+   0.00    1.08 ^ _301_/RN (DFFR_X1)
+           1.08   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _301_/CK (DFFR_X1)
+   0.04   10.04   library recovery time
+          10.04   data required time
+---------------------------------------------------------
+          10.04   data required time
+          -1.08   data arrival time
+---------------------------------------------------------
+           8.96   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _291_ (recovery check against rising-edge clock core_clk)
+Path Group: **async_default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v rst (in)
+   0.01    1.01 ^ _186_/ZN (INV_X1)
+   0.00    1.01 ^ _291_/RN (DFFR_X1)
+           1.01   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _291_/CK (DFFR_X1)
+   0.05   10.05   library recovery time
+          10.05   data required time
+---------------------------------------------------------
+          10.05   data required time
+          -1.01   data arrival time
+---------------------------------------------------------
+           9.04   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _292_ (recovery check against rising-edge clock core_clk)
+Path Group: **async_default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v rst (in)
+   0.01    1.01 ^ _187_/ZN (INV_X1)
+   0.00    1.01 ^ _292_/RN (DFFR_X1)
+           1.01   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _292_/CK (DFFR_X1)
+   0.05   10.05   library recovery time
+          10.05   data required time
+---------------------------------------------------------
+          10.05   data required time
+          -1.01   data arrival time
+---------------------------------------------------------
+           9.04   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _293_ (recovery check against rising-edge clock core_clk)
+Path Group: **async_default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v rst (in)
+   0.01    1.01 ^ _185_/ZN (INV_X1)
+   0.00    1.01 ^ _293_/RN (DFFR_X1)
+           1.01   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _293_/CK (DFFR_X1)
+   0.05   10.05   library recovery time
+          10.05   data required time
+---------------------------------------------------------
+          10.05   data required time
+          -1.01   data arrival time
+---------------------------------------------------------
+           9.04   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _294_ (recovery check against rising-edge clock core_clk)
+Path Group: **async_default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v rst (in)
+   0.01    1.01 ^ _188_/ZN (INV_X1)
+   0.00    1.01 ^ _294_/RN (DFFR_X1)
+           1.01   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _294_/CK (DFFR_X1)
+   0.05   10.05   library recovery time
+          10.05   data required time
+---------------------------------------------------------
+          10.05   data required time
+          -1.01   data arrival time
+---------------------------------------------------------
+           9.04   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _295_ (recovery check against rising-edge clock core_clk)
+Path Group: **async_default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v rst (in)
+   0.01    1.01 ^ _189_/ZN (INV_X1)
+   0.00    1.01 ^ _295_/RN (DFFR_X1)
+           1.01   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _295_/CK (DFFR_X1)
+   0.05   10.05   library recovery time
+          10.05   data required time
+---------------------------------------------------------
+          10.05   data required time
+          -1.01   data arrival time
+---------------------------------------------------------
+           9.04   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _296_ (recovery check against rising-edge clock core_clk)
+Path Group: **async_default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v rst (in)
+   0.01    1.01 ^ _190_/ZN (INV_X1)
+   0.00    1.01 ^ _296_/RN (DFFR_X1)
+           1.01   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _296_/CK (DFFR_X1)
+   0.05   10.05   library recovery time
+          10.05   data required time
+---------------------------------------------------------
+          10.05   data required time
+          -1.01   data arrival time
+---------------------------------------------------------
+           9.04   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _297_ (recovery check against rising-edge clock core_clk)
+Path Group: **async_default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v rst (in)
+   0.01    1.01 ^ _192_/ZN (INV_X1)
+   0.00    1.01 ^ _297_/RN (DFFR_X1)
+           1.01   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _297_/CK (DFFR_X1)
+   0.05   10.05   library recovery time
+          10.05   data required time
+---------------------------------------------------------
+          10.05   data required time
+          -1.01   data arrival time
+---------------------------------------------------------
+           9.04   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _298_ (recovery check against rising-edge clock core_clk)
+Path Group: **async_default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v rst (in)
+   0.01    1.01 ^ _193_/ZN (INV_X1)
+   0.00    1.01 ^ _298_/RN (DFFR_X1)
+           1.01   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _298_/CK (DFFR_X1)
+   0.05   10.05   library recovery time
+          10.05   data required time
+---------------------------------------------------------
+          10.05   data required time
+          -1.01   data arrival time
+---------------------------------------------------------
+           9.04   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _299_ (recovery check against rising-edge clock core_clk)
+Path Group: **async_default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v rst (in)
+   0.01    1.01 ^ _194_/ZN (INV_X1)
+   0.00    1.01 ^ _299_/RN (DFFR_X1)
+           1.01   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _299_/CK (DFFR_X1)
+   0.05   10.05   library recovery time
+          10.05   data required time
+---------------------------------------------------------
+          10.05   data required time
+          -1.01   data arrival time
+---------------------------------------------------------
+           9.04   slack (MET)
+
+
+Startpoint: _292_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: result_out[7] (output port clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _292_/CK (DFFR_X1)
+   0.09    0.09 v _292_/Q (DFFR_X1)
+   0.11    0.20 ^ _280_/ZN (NOR2_X1)
+   0.03    0.23 v _217_/ZN (AOI22_X1)
+   0.08    0.31 ^ _218_/ZN (NOR3_X1)
+   0.03    0.34 v _221_/ZN (AOI21_X1)
+   0.05    0.39 ^ _224_/ZN (OAI21_X1)
+   0.03    0.41 v _228_/ZN (AOI21_X1)
+   0.04    0.46 ^ _231_/ZN (OAI21_X1)
+   0.03    0.48 v _234_/ZN (AOI21_X1)
+   0.03    0.52 ^ _238_/ZN (OAI21_X1)
+   0.05    0.56 ^ _242_/ZN (XNOR2_X1)
+   0.01    0.57 v _243_/ZN (INV_X1)
+   0.00    0.57 v result_out[7] (out)
+           0.57   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -0.57   data arrival time
+---------------------------------------------------------
+           8.43   slack (MET)
+
+
+Startpoint: _292_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: result_out[6] (output port clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _292_/CK (DFFR_X1)
+   0.09    0.09 v _292_/Q (DFFR_X1)
+   0.11    0.20 ^ _280_/ZN (NOR2_X1)
+   0.03    0.23 v _217_/ZN (AOI22_X1)
+   0.08    0.31 ^ _218_/ZN (NOR3_X1)
+   0.03    0.34 v _221_/ZN (AOI21_X1)
+   0.05    0.39 ^ _224_/ZN (OAI21_X1)
+   0.03    0.41 v _228_/ZN (AOI21_X1)
+   0.04    0.46 ^ _231_/ZN (OAI21_X1)
+   0.03    0.48 v _234_/ZN (AOI21_X1)
+   0.04    0.52 v _277_/ZN (XNOR2_X1)
+   0.00    0.52 v result_out[6] (out)
+           0.52   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -0.52   data arrival time
+---------------------------------------------------------
+           8.48   slack (MET)
+
+
+Startpoint: _292_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: result_out[5] (output port clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _292_/CK (DFFR_X1)
+   0.09    0.09 v _292_/Q (DFFR_X1)
+   0.11    0.20 ^ _280_/ZN (NOR2_X1)
+   0.03    0.23 v _217_/ZN (AOI22_X1)
+   0.08    0.31 ^ _218_/ZN (NOR3_X1)
+   0.03    0.34 v _221_/ZN (AOI21_X1)
+   0.05    0.39 ^ _224_/ZN (OAI21_X1)
+   0.03    0.41 v _228_/ZN (AOI21_X1)
+   0.04    0.46 ^ _231_/ZN (OAI21_X1)
+   0.05    0.50 ^ _270_/ZN (XNOR2_X1)
+   0.00    0.50 ^ result_out[5] (out)
+           0.50   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -0.50   data arrival time
+---------------------------------------------------------
+           8.50   slack (MET)
+
+
+Startpoint: _292_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: result_out[4] (output port clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _292_/CK (DFFR_X1)
+   0.09    0.09 v _292_/Q (DFFR_X1)
+   0.11    0.20 ^ _280_/ZN (NOR2_X1)
+   0.03    0.23 v _217_/ZN (AOI22_X1)
+   0.08    0.31 ^ _218_/ZN (NOR3_X1)
+   0.03    0.34 v _221_/ZN (AOI21_X1)
+   0.05    0.39 ^ _224_/ZN (OAI21_X1)
+   0.03    0.41 v _228_/ZN (AOI21_X1)
+   0.04    0.45 v _255_/ZN (XNOR2_X1)
+   0.00    0.45 v result_out[4] (out)
+           0.45   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -0.45   data arrival time
+---------------------------------------------------------
+           8.55   slack (MET)
+
+
+Startpoint: _292_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: result_out[3] (output port clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _292_/CK (DFFR_X1)
+   0.09    0.09 v _292_/Q (DFFR_X1)
+   0.11    0.20 ^ _280_/ZN (NOR2_X1)
+   0.03    0.23 v _217_/ZN (AOI22_X1)
+   0.08    0.31 ^ _218_/ZN (NOR3_X1)
+   0.03    0.34 v _221_/ZN (AOI21_X1)
+   0.05    0.39 ^ _224_/ZN (OAI21_X1)
+   0.05    0.43 ^ _261_/ZN (XNOR2_X1)
+   0.00    0.43 ^ result_out[3] (out)
+           0.43   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -0.43   data arrival time
+---------------------------------------------------------
+           8.57   slack (MET)
+
+
+Startpoint: _292_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: result_out[2] (output port clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _292_/CK (DFFR_X1)
+   0.09    0.09 v _292_/Q (DFFR_X1)
+   0.11    0.20 ^ _280_/ZN (NOR2_X1)
+   0.03    0.23 v _217_/ZN (AOI22_X1)
+   0.08    0.31 ^ _218_/ZN (NOR3_X1)
+   0.03    0.34 v _221_/ZN (AOI21_X1)
+   0.04    0.38 v _265_/ZN (XNOR2_X1)
+   0.00    0.38 v result_out[2] (out)
+           0.38   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -0.38   data arrival time
+---------------------------------------------------------
+           8.62   slack (MET)
+
+
+Startpoint: _292_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: result_out[1] (output port clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _292_/CK (DFFR_X1)
+   0.09    0.09 v _292_/Q (DFFR_X1)
+   0.11    0.20 ^ _280_/ZN (NOR2_X1)
+   0.03    0.23 v _217_/ZN (AOI22_X1)
+   0.08    0.31 ^ _218_/ZN (NOR3_X1)
+   0.05    0.36 ^ _251_/ZN (XNOR2_X1)
+   0.00    0.36 ^ result_out[1] (out)
+           0.36   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -0.36   data arrival time
+---------------------------------------------------------
+           8.64   slack (MET)
+
+
+Startpoint: _292_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: result_out[0] (output port clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _292_/CK (DFFR_X1)
+   0.09    0.09 v _292_/Q (DFFR_X1)
+   0.11    0.20 ^ _280_/ZN (NOR2_X1)
+   0.03    0.23 v _217_/ZN (AOI22_X1)
+   0.05    0.28 v _254_/ZN (XNOR2_X1)
+   0.00    0.28 v result_out[0] (out)
+           0.28   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -0.28   data arrival time
+---------------------------------------------------------
+           8.72   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _317_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v rst (in)
+   0.10    1.10 ^ _245_/ZN (NOR2_X1)
+   0.02    1.12 v _246_/ZN (NAND2_X1)
+   0.02    1.14 ^ _249_/ZN (OAI21_X1)
+   0.00    1.14 ^ _317_/D (DFF_X1)
+           1.14   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _317_/CK (DFF_X1)
+  -0.03    9.97   library setup time
+           9.97   data required time
+---------------------------------------------------------
+           9.97   data required time
+          -1.14   data arrival time
+---------------------------------------------------------
+           8.82   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _314_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v rst (in)
+   0.10    1.10 ^ _245_/ZN (NOR2_X1)
+   0.02    1.12 v _257_/ZN (NAND2_X1)
+   0.02    1.14 ^ _259_/ZN (NAND2_X1)
+   0.00    1.14 ^ _314_/D (DFF_X1)
+           1.14   data arrival time
+
+  10.00   10.00   clock core_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _314_/CK (DFF_X1)
+  -0.03    9.97   library setup time
+           9.97   data required time
+---------------------------------------------------------
+           9.97   data required time
+          -1.14   data arrival time
+---------------------------------------------------------
+           8.83   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _301_ (removal check against rising-edge clock core_clk)
+Path Group: **async_default**
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v rst (in)
+   0.08    1.08 ^ _156_/ZN (INV_X1)
+   0.00    1.08 ^ _301_/RN (DFFR_X1)
+           1.08   data arrival time
+
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ _301_/CK (DFFR_X1)
+   0.28    0.28   library removal time
+           0.28   data required time
+---------------------------------------------------------
+           0.28   data required time
+          -1.08   data arrival time
+---------------------------------------------------------
+           0.81   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _291_ (removal check against rising-edge clock core_clk)
+Path Group: **async_default**
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v rst (in)
+   0.01    1.01 ^ _186_/ZN (INV_X1)
+   0.00    1.01 ^ _291_/RN (DFFR_X1)
+           1.01   data arrival time
+
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ _291_/CK (DFFR_X1)
+   0.19    0.19   library removal time
+           0.19   data required time
+---------------------------------------------------------
+           0.19   data required time
+          -1.01   data arrival time
+---------------------------------------------------------
+           0.82   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _292_ (removal check against rising-edge clock core_clk)
+Path Group: **async_default**
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v rst (in)
+   0.01    1.01 ^ _187_/ZN (INV_X1)
+   0.00    1.01 ^ _292_/RN (DFFR_X1)
+           1.01   data arrival time
+
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ _292_/CK (DFFR_X1)
+   0.19    0.19   library removal time
+           0.19   data required time
+---------------------------------------------------------
+           0.19   data required time
+          -1.01   data arrival time
+---------------------------------------------------------
+           0.82   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _293_ (removal check against rising-edge clock core_clk)
+Path Group: **async_default**
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v rst (in)
+   0.01    1.01 ^ _185_/ZN (INV_X1)
+   0.00    1.01 ^ _293_/RN (DFFR_X1)
+           1.01   data arrival time
+
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ _293_/CK (DFFR_X1)
+   0.19    0.19   library removal time
+           0.19   data required time
+---------------------------------------------------------
+           0.19   data required time
+          -1.01   data arrival time
+---------------------------------------------------------
+           0.82   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _294_ (removal check against rising-edge clock core_clk)
+Path Group: **async_default**
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v rst (in)
+   0.01    1.01 ^ _188_/ZN (INV_X1)
+   0.00    1.01 ^ _294_/RN (DFFR_X1)
+           1.01   data arrival time
+
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ _294_/CK (DFFR_X1)
+   0.19    0.19   library removal time
+           0.19   data required time
+---------------------------------------------------------
+           0.19   data required time
+          -1.01   data arrival time
+---------------------------------------------------------
+           0.82   slack (MET)
+
+
+Startpoint: _318_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _318_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _318_/CK (DFFR_X1)
+   0.06    0.06 ^ _318_/QN (DFFR_X1)
+   0.00    0.06 ^ _318_/D (DFFR_X1)
+           0.06   data arrival time
+
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ _318_/CK (DFFR_X1)
+   0.01    0.01   library hold time
+           0.01   data required time
+---------------------------------------------------------
+           0.01   data required time
+          -0.06   data arrival time
+---------------------------------------------------------
+           0.06   slack (MET)
+
+
+Startpoint: _294_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _291_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _294_/CK (DFFR_X1)
+   0.07    0.07 v _294_/QN (DFFR_X1)
+   0.02    0.08 ^ _178_/ZN (NAND2_X1)
+   0.02    0.10 v _179_/ZN (OAI22_X1)
+   0.00    0.10 v _291_/D (DFFR_X1)
+           0.10   data arrival time
+
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ _291_/CK (DFFR_X1)
+   0.00    0.00   library hold time
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -0.10   data arrival time
+---------------------------------------------------------
+           0.10   slack (MET)
+
+
+Startpoint: _294_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _294_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _294_/CK (DFFR_X1)
+   0.07    0.07 ^ _294_/QN (DFFR_X1)
+   0.04    0.11 ^ _173_/Z (MUX2_X1)
+   0.00    0.11 ^ _294_/D (DFFR_X1)
+           0.11   data arrival time
+
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ _294_/CK (DFFR_X1)
+   0.01    0.01   library hold time
+           0.01   data required time
+---------------------------------------------------------
+           0.01   data required time
+          -0.11   data arrival time
+---------------------------------------------------------
+           0.10   slack (MET)
+
+
+Startpoint: _306_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _306_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _306_/CK (DFF_X1)
+   0.08    0.08 v _306_/Q (DFF_X1)
+   0.03    0.11 v _258_/ZN (AND2_X1)
+   0.00    0.11 v _306_/D (DFF_X1)
+           0.11   data arrival time
+
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ _306_/CK (DFF_X1)
+   0.00    0.00   library hold time
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -0.11   data arrival time
+---------------------------------------------------------
+           0.11   slack (MET)
+
+
+Startpoint: _302_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _302_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _302_/CK (DFF_X1)
+   0.08    0.08 v _302_/Q (DFF_X1)
+   0.03    0.11 v _286_/ZN (AND2_X1)
+   0.00    0.11 v _302_/D (DFF_X1)
+           0.11   data arrival time
+
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ _302_/CK (DFF_X1)
+   0.00    0.00   library hold time
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -0.11   data arrival time
+---------------------------------------------------------
+           0.11   slack (MET)
+
+
+tns 0.00

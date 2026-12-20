@@ -1,0 +1,20 @@
+read_verilog src/alu_8bit.v
+read_verilog src/cpu_controller.v
+read_verilog src/datapath.v
+read_verilog src/instruction_decoder.v
+read_verilog src/instruction_fetch.v
+read_verilog src/instruction_memory.v
+read_verilog src/instruction_register.v
+read_verilog src/processor.v
+read_verilog src/program_counter.v
+read_verilog src/register_file.v
+
+hierarchy -check -top processor
+
+synth -top processor -flatten
+
+
+dfflibmap -liberty ../libraries/NangateOpenCellLibrary_typical.lib
+abc -liberty ../libraries/NangateOpenCellLibrary_typical.lib
+stat -liberty ../libraries/NangateOpenCellLibrary_typical.lib
+write_verilog -noattr netlists/processor_mapped.v

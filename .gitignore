@@ -15,3 +15,23 @@ __pycache__/
 sim_build/
 results.xml
 *.vscode
+
+#Yosys temporary and generated files
+
+*.log
+*.tmp
+*.bak
+
+.DS_Store
+Thumbs.db
+*.rpt
+*.sav
+result.xml
+coverage.xml
+*.vvp
+*.fst
+*.lxt
+*.lxt2
+*~
+*.swp
+*.swo

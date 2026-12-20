@@ -239,3 +239,69 @@ Through this project, I am exploring:
 The waveform below illustrates the internal signals and timing behavior of the processor's modules, organized according to their hierarchical structure.
 
 ![8_BIT_PROCESSOR Waveform](waveforms/processor_waveform.png)
+
+## Logic Synthesis and Static Timing Analysis
+
+The processor RTL was synthesized into a gate-level netlist using **Yosys** and the **Nangate45 standard-cell library**.
+
+### Synthesis Flow
+
+1. Read the Verilog RTL source files.
+2. Checked the design hierarchy with `hierarchy -check`.
+3. Synthesized and flattened the processor.
+4. Mapped flip-flops using `dfflibmap`.
+5. Mapped combinational logic using ABC.
+6. Generated a technology-mapped Verilog netlist.
+
+### Standard-Cell Statistics
+
+| Metric | Result |
+|---|---:|
+| Total standard-cell instances | 164 |
+| Flip-flops | 29 |
+| Combinational cells | 135 |
+## Netlist Visualization
+
+### Block-Level Netlist
+The block-level netlist illustrates the structural organization of the processor, showing the major functional units and their interconnections.
+
+![Processor Block-Level Netlist](netlists/block_level_netlist.png)
+
+### Gate-Level Netlist
+The gate-level netlist illustrates the technology-mapped processor design generated using Yosys and the Nangate45 standard-cell library.
+
+
+
+![Processor Gate-Level Netlist](netlists/gate_level_netlist.png)
+
+
+### Static Timing Analysis — OpenSTA
+
+Static timing analysis was performed using **OpenSTA** with the Nangate45 typical timing library.
+
+| Parameter | Result |
+|---|---:|
+| Clock period | 10 ns |
+| Clock frequency (constraint) | 100 MHz |
+| Worst reported output-path slack | +8.43 ns |
+| Minimum reported hold slack | +0.06 ns |
+| Total Negative Slack (TNS) | 0.00 ns |
+
+The reported setup, hold and reset timing checks passed under the applied constraints.
+
+**Timing constraints:** A 10 ns clock period was used. Illustrative 1 ns input and output delays were applied for interface timing analysis.
+
+**Note:** These are pre-layout timing results using an ideal clock, without extracted routing parasitics. They should not be interpreted as post-layout timing or guaranteed operating frequency.
+
+The OpenSTA report is available at:
+
+`reports/opensta_report.txt`
+
+### Tools Used for ASIC Synthesis and Timing
+
+| Tool / Library | Purpose |
+|---|---|
+| Yosys | RTL synthesis |
+| ABC | Combinational logic mapping |
+| Nangate45 | Standard-cell technology library |
+| OpenSTA | Static timing analysis |
